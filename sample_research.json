@@ -1,0 +1,34 @@
+﻿[
+    {
+        "Disease":  "Female Health",
+        "Title":  "Ethnopharmocological study of medicinal plants used for treatment of skin diseases by herbalists in Northwestern region of Algeria.",
+        "URL":  "https://pubmed.ncbi.nlm.nih.gov/41758749/",
+        "PMID":  "41758749",
+        "Abstract":  "AbstractText AbstractText AbstractText AbstractText"
+    },
+    {
+        "Disease":  "Infertility",
+        "Title":  [
+                      "System.Xml.XmlText",
+                      "System.Xml.XmlElement",
+                      "System.Xml.XmlText"
+                  ],
+        "URL":  "https://pubmed.ncbi.nlm.nih.gov/41606748/",
+        "PMID":  "41606748",
+        "Abstract":  "\u0026lt;i\u0026gt;Terminalia myrtifolia\u0026lt;/i\u0026gt; (M.A.Lawson) Gere \u0026 Boatwr. has a long history of medicinal use in tropical Africa. The primary purpose of this study was to review the ecology, botany and medicinal properties of \u0026lt;i\u0026gt;T. myrtifolia\u0026lt;/i\u0026gt;. A search for available information on the ecology, medicinal uses and ethnopharmacological properties of \u0026lt;i\u0026gt;T. myrtifolia\u0026lt;/i\u0026gt; was conducted by systematically searching the scientific databases such as ScienceDirect\u0026lt;sup\u0026gt;®\u0026lt;/sup\u0026gt;, PubMed\u0026lt;sup\u0026gt;®\u0026lt;/sup\u0026gt;, Web of Science, SpringerLink\u0026lt;sup\u0026gt;®\u0026lt;/sup\u0026gt;, Google Scholar, Scopus\u0026lt;sup\u0026gt;®\u0026lt;/sup\u0026gt; and SciELO, as well as pre-electronic literature sources such as book chapters, books and other scientific publications obtained from the university library. This study showed that the bark, fruits, leaves, roots or stem bark of \u0026lt;i\u0026gt;T. myrtifolia\u0026lt;/i\u0026gt; are used as traditional medicines for menstrual problems, dysentery, fever, infertility or sterility, swellings of the stomach, venereal diseases, sores and wounds. The ethnopharmacological evaluations showed that the crude extracts and phytochemical compounds isolated from the species have antibacterial, antifungal and antiproliferative activities. To realize the full potential of \u0026lt;i\u0026gt;T. myrtifolia \u0026lt;/i\u0026gt;as an herbal medicine, future studies should focus on conducting detailed phytochemical, pharmacological and toxicological evaluations, \u0026lt;i\u0026gt;in vivo\u0026lt;/i\u0026gt; and clinical research."
+    },
+    {
+        "Disease":  "Thalassemia",
+        "Title":  "Correlation between the in vitro iron chelating activity and poly phenol and flavonoid contents of some medicinal plants.",
+        "URL":  "https://pubmed.ncbi.nlm.nih.gov/19777789/",
+        "PMID":  "19777789",
+        "Abstract":  "Iron chelating activity of 16 extracts from 11 medicinal plants has been determined to find alternative sources with lower side effects in thalassemic patients. Thalassemia is characterized by iron overload and chelation therapy reduces iron-related complications and thereby improves quality of life and overall survival. Because of poor oral bioavailability, short plasma half-life and severe side effects of available chelators, this screening may be useful in this area. Extracts were prepared by soaking dry material of the selected plant in appropriate solvent. Phenol and flavonoid content of the extract were measured by Folin Ciocalteu and AlCl3 colorimetric assays. Phenol content of the extracts varied between 8.4-194.9 mg g(-1) of extract. The highest chelating activity was found in aerial parts of Leonurus cardiana and Grammosciadium platycarpum which had high amount of phenol and flavonoid contents. All extracts contained various amount of flavonoids from 5.9 to 90.9 mg g(-1) of extract. Weak correlations were found between phenolic and flavonoids contents and iron chelatory activity with R2 = 0.40. Extracts with high phytochemicals and chelating activity can be candidate as a good source of new agents for thalassemic patients."
+    },
+    {
+        "Disease":  "Kidney",
+        "Title":  "Herbal medicine use and renal dysfunction among persons living with HIV on Tenofovir-based ART in Kampala, Uganda.",
+        "URL":  "https://pubmed.ncbi.nlm.nih.gov/41706696/",
+        "PMID":  "41706696",
+        "Abstract":  "AbstractText AbstractText AbstractText AbstractText AbstractText"
+    }
+]

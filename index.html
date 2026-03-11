@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity-Tibb | Global Medical Research Portal</title>
+    <link rel="stylesheet" href="index.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Local Font Support for Jameel Noori Nastaliq should be installed on client system -->
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">A</span>
+                <span class="logo-text">Antigravity-Tibb</span>
+            </div>
+            <div class="sidebar-branding">
+                <span class="branding-title">Expert Researcher</span>
+                <span class="branding-name">Hakeem Nazir Ahmad</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">Dashboard</a>
+                <a href="#" class="nav-item">Thalassemia</a>
+                <a href="#" class="nav-item">Infertility</a>
+                <a href="#" class="nav-item">Kidney Health</a>
+                <a href="#" class="nav-item">Female Health</a>
+                <a href="#" class="nav-item">Diabetes</a>
+                <a href="#" class="nav-item">Liver Health</a>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Clinic: Hakeem Nazir Ahmad</p>
+                <p class="verification">FTJ Research Certified</p>
+                <span class="status-online">System Live</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="search-container">
+                    <input type="text" placeholder="Search Global Medical Databases (PubMed, Google Scholar)..."
+                        id="global-search">
+                    <button class="search-btn">Search</button>
+                </div>
+                <div class="user-profile">
+                    <div class="profile-info">
+                        <span class="profile-name">Hakeem Nazir Ahmad</span>
+                        <span class="profile-rank">Lead Clinical Researcher</span>
+                    </div>
+                    <div class="profile-avatar">HN</div>
+                </div>
+            </header>
+
+            <section class="hero">
+                <h1>Bridging <span class="accent">Hikmat</span> with <span class="accent-alt">Modern Science</span></h1>
+                <p>Global Research Aggregator & AI Translation for Unani Medicine</p>
+            </section>
+
+            <div class="dashboard-grid">
+                <!-- Research Stats -->
+                <div class="stats-card">
+                    <h3>Total Research</h3>
+                    <div class="stat-value">1,240+</div>
+                    <p>Articles fetched via MeSH</p>
+                </div>
+                <div class="stats-card">
+                    <h3>Urdu Summaries</h3>
+                    <div class="stat-value">850</div>
+                    <p>AI Contextual Translations</p>
+                </div>
+                <div class="stats-card">
+                    <h3>Active Modules</h3>
+                    <div class="stat-value">8</div>
+                    <p>Specialized Disease Sections</p>
+                </div>
+            </div>
+
+            <section class="recent-research">
+                <div class="section-header">
+                    <h2>Priority Disease Modules</h2>
+                    <a href="#" class="view-all">View All Research</a>
+                </div>
+
+                <div class="disease-cards">
+                    <div class="disease-card" onclick="filterByDisease('Thalassemia')">
+                        <div class="card-image-placeholder thalassemia-img"></div>
+                        <div class="card-icon blood"></div>
+                        <h3>Thalassemia</h3>
+                        <p>Latest clinical studies on iron chelation via herbal extracts.</p>
+                        <button class="card-btn">Explore Studies</button>
+                    </div>
+                    <div class="disease-card" onclick="filterByDisease('Infertility')">
+                        <div class="card-image-placeholder infertility-img"></div>
+                        <div class="card-icon fertility"></div>
+                        <h3>Infertility</h3>
+                        <p>Herbal interventions for male and female reproductive health.</p>
+                        <button class="card-btn">Explore Studies</button>
+                    </div>
+                    <div class="disease-card" onclick="filterByDisease('Kidney')">
+                        <div class="card-image-placeholder kidney-img"></div>
+                        <div class="card-icon kidney"></div>
+                        <h3>Kidney Health</h3>
+                        <p>Traditional remedies for renal dysfunction & stones.</p>
+                        <button class="card-btn">Explore Studies</button>
+                    </div>
+                    <div class="disease-card" onclick="filterByDisease('Ashwagandha')">
+                        <div class="card-image-placeholder ashwagandha-img"></div>
+                        <div class="card-icon herbal"></div>
+                        <h3>Ashwagandha</h3>
+                        <p>Stress management and adaptogenic properties of Asgandh.</p>
+                        <button class="card-btn">Explore Studies</button>
+                    </div>
+                    <div class="disease-card" onclick="filterByDisease('Shatavari')">
+                        <div class="card-image-placeholder shatavari-img"></div>
+                        <div class="card-icon herbal"></div>
+                        <h3>Shatavari</h3>
+                        <p>Female hormonal balance and reproductive tonic research.</p>
+                        <button class="card-btn">Explore Studies</button>
+                    </div>
+                    <div class="disease-card" onclick="filterByDisease('Kalonji')">
+                        <div class="card-image-placeholder kalonji-img"></div>
+                        <div class="card-icon herbal"></div>
+                        <h3>Kalonji</h3>
+                        <p>Nigella Sativa: Clinical studies on immune modulation.</p>
+                        <button class="card-btn">Explore Studies</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Search Results Section -->
+            <section id="search-results-section" class="search-results hidden">
+                <div class="section-header">
+                    <h2 id="search-title">Search Results</h2>
+                    <button class="close-search" onclick="closeSearch()">Close Results</button>
+                </div>
+                <div id="results-container" class="results-list">
+                    <!-- Search items will be injected here -->
+                </div>
+            </section>
+        </main>
+        <div class="translation-overlay"></div>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

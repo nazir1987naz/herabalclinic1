@@ -1,0 +1,34 @@
+﻿{
+    "Female Health":  [
+                          {
+                              "title":  "",
+                              "url":  "https://pubmed.ncbi.nlm.nih.gov/41779809/",
+                              "pmid":  "41779809",
+                              "abstract":  ""
+                          }
+                      ],
+    "Infertility":  [
+                        {
+                            "title":  "",
+                            "url":  "https://pubmed.ncbi.nlm.nih.gov/41764617/",
+                            "pmid":  "41764617",
+                            "abstract":  ""
+                        }
+                    ],
+    "Thalassemia":  [
+                        {
+                            "title":  "",
+                            "url":  "https://pubmed.ncbi.nlm.nih.gov/38714239/",
+                            "pmid":  "38714239",
+                            "abstract":  ""
+                        }
+                    ],
+    "Kidney":  [
+                   {
+                       "title":  "",
+                       "url":  "https://pubmed.ncbi.nlm.nih.gov/41799036/",
+                       "pmid":  "41799036",
+                       "abstract":  ""
+                   }
+               ]
+}
